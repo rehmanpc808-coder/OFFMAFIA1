@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Fire Panel</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+🔥 FF PANEL
+</div>
+
+<ul>
+
+<li class="active">
+<i class="fa-solid fa-house"></i>
+<span>Dashboard</span>
+</li>
+
+<li>
+<i class="fa-solid fa-user"></i>
+<span>Profile</span>
+</li>
+
+<li>
+<i class="fa-solid fa-gamepad"></i>
+<span>Game Data</span>
+</li>
+
+<li>
+<i class="fa-solid fa-users"></i>
+<span>Players</span>
+</li>
+
+<li>
+<i class="fa-solid fa-chart-simple"></i>
+<span>Statistics</span>
+</li>
+
+<li>
+<i class="fa-solid fa-gear"></i>
+<span>Settings</span>
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+
+<h2>Free Fire Dashboard</h2>
+
+<div class="profile">
+
+<img src="https://i.pravatar.cc/150?img=12">
+
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Total Users</h3>
+
+<h1>12,543</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Online Players</h3>
+
+<h1>1,245</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Rooms</h3>
+
+<h1>128</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Events</h3>
+
+<h1>14</h1>
+
+</div>
+
+</div>
+
+<div class="table">
+
+<h2>Latest Players</h2>
+
+<table>
+
+<tr>
+
+<th>Name</th>
+
+<th>Level</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>Rehman</td>
+
+<td>72</td>
+
+<td>Online</td>
+
+</tr>
+
+<tr>
+
+<td>Ali</td>
+
+<td>65</td>
+
+<td>Offline</td>
+
+</tr>
+
+<tr>
+
+<td>Ahmed</td>
+
+<td>81</td>
+
+<td>Online</td>
+
+</tr>
+
+<tr>
+
+<td>Usman</td>
+
+<td>59</td>
+
+<td>Playing</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
